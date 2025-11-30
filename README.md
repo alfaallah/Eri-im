@@ -1,2 +1,8 @@
 # Eri-im
-Ekber
+
+## Buraya kaydet
+
+
+
+
+C:\Users\KULLANICI_ADI\AppData\Local\
